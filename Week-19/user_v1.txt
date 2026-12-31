@@ -1,0 +1,4 @@
+
+Student question: {question}
+
+Provide a short, clear answer in simple English.
